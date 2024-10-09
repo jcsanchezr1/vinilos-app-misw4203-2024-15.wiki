@@ -17,6 +17,6 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|   Pendiente      | Ian Beltran |
 | [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |  Pendiente       | Julio Sanchez |
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |  Pendiente       | Julio Sanchez |
-| [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado.|   Pendiente      | Diego Jaramillo |
-| [HU09](HU09) | Comentar un álbum| Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  Pendiente       | Ian Beltran |
+| [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado.|   Pendiente      | Sergio Augusto |
+| [HU09](HU09) | Comentar un álbum| Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  Pendiente       | Sergio Augusto |
 
