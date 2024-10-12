@@ -1,7 +1,6 @@
 # Reuniones del equipo
 
 * [Semana 1 - Lunes 7 de octubre](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_sanchezr1_uniandes_edu_co/EbctuYCNTNBMr1lpjokLcqcBsundbdpPxEijffZSV_qD3Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4JErqo)
-* [Semana 2 - Lunes 14 de octubre](pendiente)
 
 # Listado de Historias de usuario
 ## Descripción
@@ -13,10 +12,13 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 |--------------------|--------------| ------------------| -------------------------| ------------------|
 | [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.	 |   Pendiente      | Diego Jaramillo |
 | [HU02](HU02) | Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. |   Pendiente      | Diego Jaramillo |
-| [HU03](HU03) | Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. |  Pendiente       | Ian Beltran |
-| [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|   Pendiente      | Ian Beltran |
-| [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |  Pendiente       | Julio Sanchez |
-| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |  Pendiente       | Julio Sanchez |
+| [HU03](HU03) | Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. |  Pendiente       | Ian Beltrán |
+| [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|   Pendiente      | Ian Beltrán |
+| [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |  Pendiente       | Julio Sánchez |
+| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |  Pendiente       | Julio Sánchez |
 | [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado.|   Pendiente      | Sergio Celis |
 | [HU09](HU09) | Comentar un álbum| Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  Pendiente       | Sergio Celis |
 
+# Diseño UX/UI
+## Prototipo navegable
+* [Prototipo Vinilos]([https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-i[…]ale-down&content-scaling=fixed&starting-point-node-id=22%3A168](https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-id=22-168&node-type=canvas&viewport=-248%2C66%2C0.17&t=COIUoVoaHHwnMiqp-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=22%3A168))
