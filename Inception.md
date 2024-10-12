@@ -21,4 +21,4 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 
 # Diseño UX/UI
 ## Prototipo navegable
-* [Prototipo Vinilos]([https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-i[…]ale-down&content-scaling=fixed&starting-point-node-id=22%3A168](https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-id=22-168&node-type=canvas&viewport=-248%2C66%2C0.17&t=COIUoVoaHHwnMiqp-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=22%3A168))
+* [Prototipo Vinilos](https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-i[…]ale-down&content-scaling=fixed&starting-point-node-id=22%3A168)
