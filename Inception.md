@@ -20,5 +20,6 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 | [HU09](HU09) | Comentar un álbum| Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  Pendiente       | Sergio Celis |
 
 # Diseño UX/UI
-## Prototipo navegable
-* [Prototipo Vinilos](https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-i[…]ale-down&content-scaling=fixed&starting-point-node-id=22%3A168)
+## Prototipo Vinilos App
+* [Documento Figma](https://www.figma.com/design/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?node-id=0-1&t=uLuRJy49DvlANNnA-1)
+* [Prototipo navegable](https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-i[…]ale-down&content-scaling=fixed&starting-point-node-id=22%3A168)
