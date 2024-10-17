@@ -23,3 +23,7 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 ## Prototipo Vinilos App
 * [Documento Figma](https://www.figma.com/design/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?node-id=0-1&t=uLuRJy49DvlANNnA-1)
 * [Prototipo navegable](https://www.figma.com/proto/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?page-id=0%3A1&node-i[…]ale-down&content-scaling=fixed&starting-point-node-id=22%3A168)
+
+## Espacio de trabajo
+
+![image](https://github.com/user-attachments/assets/37c987ad-ed02-445f-b91f-f8fee338fc69)
