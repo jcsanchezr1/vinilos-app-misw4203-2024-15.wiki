@@ -53,4 +53,4 @@ Para la retrospectiva utilizamos la técnica DAKI donde cada uno de los integran
 ![image](https://github.com/user-attachments/assets/1e9d37f9-b555-4238-841e-4fbe3f7690a1)
 
 # Backend Vinilos
-*[API en Heroku](https://api-backvynils-misw4203-600c0ea84373.herokuapp.com/)
+* [API en Heroku](https://api-backvynils-misw4203-600c0ea84373.herokuapp.com/)
