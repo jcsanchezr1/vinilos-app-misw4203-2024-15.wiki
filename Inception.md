@@ -29,6 +29,10 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 
 ![image](https://github.com/user-attachments/assets/37c987ad-ed02-445f-b91f-f8fee338fc69)
 
+# Sprint planning
+
+Para la planificación del _sprint_, utilizamos la técnica del _Planning Poker_ del cual obtuvimos la estimación para cada historia definida en el backlog. Nuestra HU base seleccionada fue la HU05 - Consultar listado de coleccionistas para la cual definimos un puntuación de 3 puntos de esfuerzo.
+
 # Retrospectiva
 
 Para la retrospectiva utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla, posteriormente se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección _Add_ y el de mayor votación de la sección _Improve_. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para los siguientes _sprints_.
