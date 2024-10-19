@@ -11,10 +11,10 @@
 | Sergio Augusto Celis Esteban      | s.celise@uniandes.edu.co |
 | Diego Felipe Jaramillo Álvarez | df.jaramilloa1@uniandes.edu.co |
 
-### Reunión de Seguimiento Semanal
+### Franja de reuniones de seguimiento semanal
 
-#### Lunes y Jueves 7pm-8pm
-#### Sabados 9am - 10 am
+* Lunes y Jueves 7pm-8pm
+* Sábados 9am - 10 am
 
 ### Acuerdos grupo de trabajo
 | #| Acuerdo| 
