@@ -29,7 +29,7 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 ![image](https://github.com/user-attachments/assets/37c987ad-ed02-445f-b91f-f8fee338fc69)
 
 # Retrospectiva
-* [Link del Miro](https://www.figma.com/design/5Kbo341oBP203Jo1uj0FFt/Vinilos-App?node-id=0-1&t=uLuRJy49DvlANNnA-1)
+* [Link del Miro](https://miro.com/app/board/uXjVLQ2npgg=/?share_link_id=530376371064)
 
 ![image](https://github.com/user-attachments/assets/1e9d37f9-b555-4238-841e-4fbe3f7690a1)
 
