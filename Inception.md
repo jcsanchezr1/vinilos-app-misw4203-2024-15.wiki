@@ -35,10 +35,11 @@ Para la planificación del _sprint_, utilizamos la técnica del _Planning Poker_
 
 [Link Planning Poker](https://app.planitpoker.com/room/mXcqwdyh8mBfF9gtguMxbC5FnfhuEAil)
 
-Planning Poker
+## Planning Poker
+
 <img width="1728" alt="Captura de pantalla 2024-10-18 a la(s) 23 09 57" src="https://github.com/user-attachments/assets/c3179646-810f-44b4-becf-1bf55862b5a2">
 
-Estimación de puntos de historia de usuario
+## Estimación de puntos de historia de usuario
 
 <img width="772" alt="Captura de pantalla 2024-10-18 a la(s) 23 10 08" src="https://github.com/user-attachments/assets/3182c576-796f-4830-95fe-6797ad11181a">
 
