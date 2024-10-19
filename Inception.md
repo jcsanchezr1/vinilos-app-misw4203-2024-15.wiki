@@ -31,7 +31,7 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 
 # Sprint planning
 
-Para la planificación del _sprint_, utilizamos la técnica del _Planning Poker_ del cual obtuvimos la estimación para cada historia definida en el backlog. Nuestra HU base seleccionada fue la HU05 - Consultar listado de coleccionistas para la cual definimos un puntuación de 3 puntos de esfuerzo.
+Para la planificación del _sprint_, utilizamos la técnica del _Planning Poker_ del cual obtuvimos la estimación para cada historia definida en el backlog. Nuestra HU base seleccionada fue la `HU05 - Consultar listado de coleccionistas` para la cual definimos un valor de 5 puntos de esfuerzo.
 
 # Retrospectiva
 
