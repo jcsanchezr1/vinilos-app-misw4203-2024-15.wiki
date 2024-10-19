@@ -30,7 +30,7 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 
 # Retrospectiva
 
-Para la retrospectiva utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla, posteriormente se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección Add y el de mayor votación de la sección Improve. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para los siguientes sprints.
+Para la retrospectiva utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla, posteriormente se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección _Add_ y el de mayor votación de la sección _Improve_. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para los siguientes _sprints_.
 
 * [Link del Miro](https://miro.com/app/board/uXjVLQ2npgg=/?share_link_id=530376371064)
 
