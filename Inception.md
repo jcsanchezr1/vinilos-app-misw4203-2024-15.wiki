@@ -29,6 +29,9 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 ![image](https://github.com/user-attachments/assets/37c987ad-ed02-445f-b91f-f8fee338fc69)
 
 # Retrospectiva
+
+Para la retrospectiva utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla, posteriormente se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección Add y el de mayor votación de la sección Improve. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para los siguientes sprints.
+
 * [Link del Miro](https://miro.com/app/board/uXjVLQ2npgg=/?share_link_id=530376371064)
 
 ![image](https://github.com/user-attachments/assets/1e9d37f9-b555-4238-841e-4fbe3f7690a1)
