@@ -17,7 +17,7 @@ En este listado de historias de usuario tiene como objetivo crear una aplicació
 | [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |  Pendiente       | Julio Sánchez |
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |  Pendiente       | Julio Sánchez |
 | [HU07](HU07) | Crear un álbum | Como usuario coleccionista quiero crear un álbum nuevo para agregar álbumes a la lista principal y que puedan ser consultados posteriormente|   Pendiente      | Sergio Celis |
-| [HU09](HU09) | Comentar un álbum| Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  Pendiente       | Sergio Celis |
+| [HU09](HU09) | Comentar un álbum| Como coleccionista, quiero comentar un álbum para dar a conocer mi opinión sobre el mismo a los demás usuarios  |  Pendiente       | Sergio Celis |
 
 # Diseño UX/UI
 ## Prototipo Vinilos App
