@@ -8,4 +8,4 @@
 
 # Estrategia de pruebas
 
-* [Estrategia de pruebas](pendiente)
+* [Estrategia de pruebas](https://drive.google.com/file/d/1Jlc17KcEcVa5Cuh_1pZgg9GoFtvIzUaz/view?usp=sharing)
