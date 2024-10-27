@@ -7,3 +7,5 @@
 * [Diseño arquitectónico](https://drive.google.com/file/d/1yFUGXb21MTUa92YRrtsyUlrdZ-fgHlQC/view?usp=sharing)
 
 # Estrategia de pruebas
+
+* [Estrategia de pruebas](pendiente)
