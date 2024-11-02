@@ -9,7 +9,7 @@
 
 # Estrategia de pruebas
 
-* [Estrategia de pruebas](https://drive.google.com/file/d/1Jlc17KcEcVa5Cuh_1pZgg9GoFtvIzUaz/view?usp=sharing)
+* [Estrategia de pruebas](https://drive.google.com/file/d/12SQRSaGo-hF1C5joXR2XWX75H0yX9fLs/view?usp=sharing)
 
 # Resultado de las pruebas
 
