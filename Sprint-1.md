@@ -15,7 +15,7 @@
 
 ## Resultado pruebas manuales
 
-* [Ejecución pruebas Sprint 1](https://drive.google.com/file/d/11H_9JTKvBQBZHguAGGeeJ1bd-KXgKbC8/view?usp=sharing)
+* [Ejecución pruebas sprint 1](https://drive.google.com/file/d/1JP55KGmXkbxWpQ-GKMPP9PShb_hIFBi8/view?usp=sharing)
 
 ## Resultado pruebas automatizadas E2E Espresso
 
