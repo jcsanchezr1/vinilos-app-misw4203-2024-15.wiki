@@ -15,7 +15,7 @@
 
 ## Resultado pruebas manuales
 
-## Resultado pruebas E2E Espresso
+## Resultado pruebas automatizadas E2E Espresso
 
 <img width="1728" alt="Captura de pantalla 2024-11-02 a la(s) 19 45 42" src="https://github.com/user-attachments/assets/3b719b2f-cac5-45c4-a3d3-d7e40b36b113">
 
