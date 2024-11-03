@@ -26,3 +26,4 @@
 
 * [BUG01](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/11)
 * [BUG02](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/12)
+* [BUG03](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/17)
