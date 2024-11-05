@@ -29,6 +29,9 @@
 * [BUG03](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/17)
 
 ## Gráfica de velocidad - Burndown chart
+
+El sprint 01 se asumió con un esfuerzo de 21 puntos, los cuales fueron completados en el tiempo establecido. En la siguiente gráfica, se puede observar la forma en que el equipo completó las historias durante el sprint, evidenciando que se pudo cumplir con el objetivo del sprint planteado desde la planeación. Debido a nuestro _definition of done_ que contempla el desarrollo de la historia y la implementación de las pruebas exitosamente, es que la gráfica muestra variaciones hasta casi el final de la iteración.
+
 ![image](https://github.com/user-attachments/assets/9c723ec3-be71-4cd0-87af-c6e59f99c8ce)
 
 ## Retrospectiva
