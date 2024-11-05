@@ -9,7 +9,7 @@ Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase
 
 ![image](https://github.com/user-attachments/assets/956353cf-7fca-4489-b1df-e775edffe00a)
 
-Como se puede observar, además de las historias de usuario establecidas, se asumirán también tres bugs encontrados durante las pruebas realizadas en el sprint anterior.
+Como se puede observar, además de las historias de usuario establecidas, se trabajarán también tres bugs encontrados durante las pruebas realizadas en el sprint anterior. En total se definieron 18 puntos de esfuerzo para este sprint; cabe aclarar que aunque en el sprint anterior se trabajaron 21 puntos de esfuerzo, para esta iteración se tuvo en cuenta el esfuerzo adicional que requerirán la solución de estos bugs.
 
 # Diseño arquitectónico
 
