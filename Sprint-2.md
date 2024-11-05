@@ -1,6 +1,6 @@
 # Reuniones del equipo
 
-* [Semana 5 - Lunes 04 de noviembre](pendiente)
+* [Semana 5 - Lunes 04 de noviembre](https://1drv.ms/v/s!AjoHFEIAVlsbjvNRNa0Ibg0MAImDhg?e=R1UEgW)
 * [Semana 6 - Lunes 11 de noviembre](pendiente)
 
 # Diseño arquitectónico
