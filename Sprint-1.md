@@ -28,6 +28,9 @@
 * [BUG02](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/12)
 * [BUG03](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/17)
 
+## Gráfica de velocidad - Burndown chart
+![image](https://github.com/user-attachments/assets/2173fd33-be2c-4003-a5ed-8f103d7588ea)
+
 ## Retrospectiva
 
 Para la retrospectiva utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla, posteriormente se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección _Add_ y el de mayor votación de la sección _Improve_. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para los siguientes _sprints_.
