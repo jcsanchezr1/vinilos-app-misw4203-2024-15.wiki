@@ -3,6 +3,14 @@
 * [Semana 5 - Lunes 04 de noviembre](https://1drv.ms/v/s!AjoHFEIAVlsbjvNRNa0Ibg0MAImDhg?e=R1UEgW)
 * [Semana 6 - Lunes 11 de noviembre](pendiente)
 
+# Sprint planning
+
+Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase inception, sin embargo, se hizo una nueva asignación de responsables. Las historias que se van a asumir en esta iteración son las siguientes:
+
+![image](https://github.com/user-attachments/assets/956353cf-7fca-4489-b1df-e775edffe00a)
+
+Como se puede observar, además de las historias de usuario establecidas, se asumirán también tres bugs encontrados durante las pruebas realizadas en el sprint anterior.
+
 # Diseño arquitectónico
 
 * [Diseño arquitectónico](https://drive.google.com/file/d/1AyscoB0MKnFx5l2Hf7Hfs24cX6PqrD0n/view?usp=sharing)
