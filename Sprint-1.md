@@ -29,7 +29,7 @@
 * [BUG03](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/17)
 
 ## Gráfica de velocidad - Burndown chart
-![image](https://github.com/user-attachments/assets/2173fd33-be2c-4003-a5ed-8f103d7588ea)
+![image](https://github.com/user-attachments/assets/9c723ec3-be71-4cd0-87af-c6e59f99c8ce)
 
 ## Retrospectiva
 
