@@ -27,3 +27,7 @@
 * [BUG01](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/11)
 * [BUG02](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/12)
 * [BUG03](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/17)
+
+## Retrospectiva
+
+![image](https://github.com/user-attachments/assets/23ce5147-ff0e-49ec-b2dc-b47697ce3d9d)
