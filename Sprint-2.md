@@ -1,7 +1,7 @@
 # Reuniones del equipo
 
 * [Semana 5 - Lunes 04 de noviembre](https://1drv.ms/v/s!AjoHFEIAVlsbjvNRNa0Ibg0MAImDhg?e=R1UEgW)
-* [Semana 6 - Lunes 11 de noviembre](pendiente)
+* [Semana 6 - Lunes 11 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/EYjsOzxwy6xFqB8siH6curIBWx-kZLIZeyTFrY5f6kY0vw?e=A2R8GJ)
 
 # Sprint planning
 
