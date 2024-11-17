@@ -13,7 +13,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 # Diseño arquitectónico
 
-* [Diseño arquitectónico](https://drive.google.com/file/d/1AyscoB0MKnFx5l2Hf7Hfs24cX6PqrD0n/view?usp=sharing)
+* [Diseño arquitectónico](https://drive.google.com/file/d/10OHTBqw8lpb7xril1GcUhmDD8SfQJzhD/view?usp=sharing)
 
 # Estrategia de pruebas
 
