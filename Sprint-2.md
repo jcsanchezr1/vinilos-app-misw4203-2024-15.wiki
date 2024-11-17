@@ -23,7 +23,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Resultado pruebas manuales
 
-* [Ejecución pruebas sprint 2](pendiente)
+* [Ejecución pruebas sprint 2](https://drive.google.com/file/d/1PvHAi_-qRtr2ZuupTFXBc8cup8EQBpbd/view?usp=sharing)
 
 ## Resultado pruebas automatizadas E2E Espresso
 
