@@ -37,4 +37,4 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Informe de micro optimizaciones
 
-* [Informe de micro optimizaciones](pendiente)
+* [Informe de micro optimizaciones](https://drive.google.com/file/d/1CrMhz8SQDvLotR_IPnD_qa1bxiMR40Hf/view?usp=sharing)
