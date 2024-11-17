@@ -38,3 +38,9 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 ## Informe de micro optimizaciones
 
 * [Informe de micro optimizaciones](https://drive.google.com/file/d/1CrMhz8SQDvLotR_IPnD_qa1bxiMR40Hf/view?usp=sharing)
+
+## Buenas prácticas para el consumo de memoria y evitar ANRs
+* [Informe de buenas prácticas](pendiente)
+
+## Perfilamiento del aplicativo
+* [Informe de perfilamiento](pendiente)
