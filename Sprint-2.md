@@ -30,3 +30,5 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 ![image](https://github.com/user-attachments/assets/cd2935a6-5dea-4b1d-9b5c-9328c384c8a4)
 
 ## Errores encontrados
+
+* [BUG04](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/28)
