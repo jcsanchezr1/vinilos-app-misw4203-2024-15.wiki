@@ -27,4 +27,6 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Resultado pruebas automatizadas E2E Espresso
 
+![image](https://github.com/user-attachments/assets/cd2935a6-5dea-4b1d-9b5c-9328c384c8a4)
+
 ## Errores encontrados
