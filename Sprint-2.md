@@ -32,3 +32,9 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 ## Errores encontrados
 
 * [BUG04](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/28)
+
+# Rendimiento del aplicativo
+
+## Informe de micro optimizaciones
+
+* [Informe de micro optimizaciones](pendiente)
