@@ -28,4 +28,4 @@ y finalmente para terminar con toda la implementación de coroutines, fue necesa
 toda esta implementación se hizo en todos los activities, VieModel, Repositories y NetworkServiceAdapter de la aplicación, los cambios se pueden ver más claramente en este PR.
 [Pull Request Coroutines Sprint 2](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/pull/27/files)
 
-# Evitar ANRs - Caching
+# Optimizar consumo de memoria - Caching
