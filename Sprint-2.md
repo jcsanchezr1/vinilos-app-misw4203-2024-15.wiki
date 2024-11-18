@@ -17,7 +17,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 # Estrategia de pruebas
 
-* [Estrategia de pruebas](https://drive.google.com/file/d/1GmR5cecrsFofQp4D-SnjEtEPzsnpxw8a/view?usp=sharing)
+* [Estrategia de pruebas](https://drive.google.com/file/d/1DBNoWlQUsDLVSDQ7PjqSh9DaEbki6lje/view?usp=sharing)
 
 # Resultado de las pruebas
 
