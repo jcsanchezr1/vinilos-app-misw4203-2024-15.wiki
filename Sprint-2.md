@@ -40,7 +40,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 * [Informe de micro optimizaciones](https://drive.google.com/file/d/1CrMhz8SQDvLotR_IPnD_qa1bxiMR40Hf/view?usp=sharing)
 
 ## Buenas prácticas para el consumo de memoria y evitar ANRs
-* [Informe de buenas prácticas](pendiente)
+* [Informe de buenas prácticas](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/wiki/Evidencia-el-uso-de-buenas-pr%C3%A1cticas-para-evitar-ANRs)
 
 ## Perfilamiento del aplicativo
 * [Informe de perfilamiento](pendiente)
