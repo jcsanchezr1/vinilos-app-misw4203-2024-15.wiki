@@ -26,6 +26,7 @@ y finalmente para terminar con toda la implementación de coroutines, fue necesa
 ![image](https://github.com/user-attachments/assets/098d14ab-66a0-47d9-bf7e-d58b39de8469)
 
 toda esta implementación se hizo en todos los activities, VieModel, Repositories y NetworkServiceAdapter de la aplicación, los cambios se pueden ver más claramente en este PR.
+
 [Pull Request Coroutines Sprint 2](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/pull/27/files)
 
 # Optimizar consumo de memoria - Caching
