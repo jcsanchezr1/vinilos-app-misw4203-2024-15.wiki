@@ -43,4 +43,4 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 * [Informe de buenas prácticas](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/wiki/Evidencia-el-uso-de-buenas-pr%C3%A1cticas-para-evitar-ANRs)
 
 ## Perfilamiento del aplicativo
-* [Informe de perfilamiento](pendiente)
+* [Informe de perfilamiento](https://drive.google.com/file/d/1Z_Q4i9H1xbYLwadg_gfu3W3_zNuYEYyY/view?usp=sharing)
