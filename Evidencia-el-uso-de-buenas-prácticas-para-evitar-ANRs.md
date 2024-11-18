@@ -30,3 +30,33 @@ toda esta implementación se hizo en todos los activities, VieModel, Repositorie
 [Pull Request Coroutines Sprint 2](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/pull/27/files)
 
 # Optimizar consumo de memoria - Caching
+
+Para la implementación de cache por medio de HasMap, esto fue aplicado a toda la lógica de comentarios. Esto nos permite mantener los comentarios de un albúm en la memoria y evitar llamar continuamente al API, además cada vez que se crea un nuevo comentario, luego de hacer el POST al API se actualiza el cache de comentarios y cuando la aplicación se cierra, este cache se libera para no consumir memoria innecesariamente.
+
+_CacheManager_
+
+![image](https://github.com/user-attachments/assets/9d988d64-1446-4be8-b22f-221c8f6d21f6)
+
+Luego implementamos una instancia del CacheManager en los fun de getComments y postComment
+
+_NetworkServiceAdapter_
+
+![image](https://github.com/user-attachments/assets/f9bb5fa6-01eb-45cd-87ba-8c819b927b30)
+
+una vez implementados el cache en estos metodos, los cambios fueron propagados por todas las capas.
+
+_Repository_
+
+![image](https://github.com/user-attachments/assets/44674db5-a10b-4344-869f-709f80fb5047)
+
+_ViewModel_
+
+![image](https://github.com/user-attachments/assets/836be765-1354-4686-9f43-0722b429a83a)
+
+Toda la implementación del cache se puede ver en el siguiente PR.
+[Pull Request Cache Sprint 2](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/pull/30/files)
+
+
+
+
+
