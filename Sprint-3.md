@@ -1,6 +1,6 @@
 # Reuniones del equipo
 
-* [Semana 7 - Lunes 18 de noviembre](pendiente)
+* [Semana 7 - Lunes 18 de noviembre](pendientehttps://1drv.ms/v/c/1b5b56004214073a/EchmRdJ4jDVOmtlzwxjVi7ABIiNolrDun8M2VMrVeEuGnw?e=OJBzet)
 * [Semana 7 - Viernes 22 de noviembre](pendiente)
 * [Semana 8 - Lunes 25 de noviembre](pendiente)
 * [Semana 8 - Lunes 29 de noviembre](pendiente)
