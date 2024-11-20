@@ -47,4 +47,8 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Retrospectiva
 
+Para la retrospectiva, al igual que en el sprint anterior, utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla. Posteriormente, se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección _Add_ y el de mayor votación de la sección _Improve_. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para el siguiente sprint, estas acciones de mejora se observan en la parte derecha de la plantilla. Durante la sesión se llevó a cabo una discusión sobre lo reflexionando en el sprint anterior y la forma en que el equipo evolucionó a nivel de producto y de desempeño grupal.
+
+* [Link de Miro](pendiente)
+
 ![image](https://github.com/user-attachments/assets/429c7ea7-d789-43e2-83d4-f144c67e5304)
