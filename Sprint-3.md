@@ -1,15 +1,17 @@
 # Reuniones del equipo
 
-* [Semana 5 - Lunes 04 de noviembre](https://1drv.ms/v/s!AjoHFEIAVlsbjvNRNa0Ibg0MAImDhg?e=R1UEgW)
-* [Semana 6 - Lunes 11 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/EYjsOzxwy6xFqB8siH6curIBWx-kZLIZeyTFrY5f6kY0vw?e=A2R8GJ)
+* [Semana 7 - Lunes 18 de noviembre](pendiente)
+* [Semana 7 - Viernes 22 de noviembre](pendiente)
+* [Semana 8 - Lunes 25 de noviembre](pendiente)
+* [Semana 8 - Lunes 29 de noviembre](pendiente)
 
 # Sprint planning
 
-Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase inception, sin embargo, se hizo una nueva asignación de responsables. Las historias que se van a asumir en esta iteración son las siguientes:
+Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase _inception_, sin embargo, se hizo una nueva asignación de responsables. Las historias que se van a asumir en esta iteración son las siguientes:
 
-![image](https://github.com/user-attachments/assets/956353cf-7fca-4489-b1df-e775edffe00a)
+![image](https://github.com/user-attachments/assets/4586ad77-8c23-4643-927a-e142e9b6aee9)
 
-Como se puede observar, además de las historias de usuario establecidas, se trabajarán también tres bugs encontrados durante las pruebas realizadas en el sprint anterior. En total se definieron 18 puntos de esfuerzo para este sprint; cabe aclarar que aunque en el sprint anterior se trabajaron 21 puntos de esfuerzo, para esta iteración se tuvo en cuenta el esfuerzo adicional que requerirán la solución de estos bugs.
+Como se puede observar, además de las historias de usuario establecidas, se trabajará también un _bug_ encontrado durante las pruebas realizadas en el _sprint_ anterior. En total se definieron 23 puntos de esfuerzo para este _sprint_.
 
 # Diseño arquitectónico
 
