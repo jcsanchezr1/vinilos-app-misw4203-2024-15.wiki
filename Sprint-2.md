@@ -44,3 +44,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Perfilamiento del aplicativo
 * [Informe de perfilamiento](https://drive.google.com/file/d/1Z_Q4i9H1xbYLwadg_gfu3W3_zNuYEYyY/view?usp=sharing)
+
+## Retrospectiva
+
+![image](https://github.com/user-attachments/assets/429c7ea7-d789-43e2-83d4-f144c67e5304)
