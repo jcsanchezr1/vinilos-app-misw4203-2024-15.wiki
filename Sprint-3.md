@@ -15,22 +15,14 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 # Diseño arquitectónico
 
-* [Diseño arquitectónico](https://drive.google.com/file/d/1D4xCweiIYYuuK3SrfGIQ1g0d4UQtLpS3/view?usp=sharing)
+* [Diseño arquitectónico](pendiente)
 
 # Estrategia de pruebas
 
-* [Estrategia de pruebas](https://drive.google.com/file/d/1DBNoWlQUsDLVSDQ7PjqSh9DaEbki6lje/view?usp=sharing)
+* [Estrategia de pruebas](pendiente)
 
 # Resultado de las pruebas
 
 ## Resultado pruebas manuales
 
-* [Ejecución pruebas sprint 2](https://drive.google.com/file/d/1PvHAi_-qRtr2ZuupTFXBc8cup8EQBpbd/view?usp=sharing)
-
-## Resultado pruebas automatizadas E2E Espresso
-
-![image](https://github.com/user-attachments/assets/cd2935a6-5dea-4b1d-9b5c-9328c384c8a4)
-
-## Errores encontrados
-
-* [BUG04](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/28)
+* [Ejecución pruebas sprint 3](pendiente)
