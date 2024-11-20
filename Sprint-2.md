@@ -47,6 +47,8 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Gráfica de velocidad - Burndown chart
 
+El _sprint_ 02 se asumió con un esfuerzo de 18 puntos, los cuales fueron completados en el tiempo establecido. En la siguiente gráfica, se puede observar la forma en que el equipo completó las historias durante el sprint, evidenciando que se pudo cumplir con el objetivo del sprint planteado desde la planeación. Para este sprint nuestro _definition of done_ contempló además del desarrollo de la historia y la implementación de las pruebas exitosamente, la implementación de buenas prácticas para optimizar el desempeño de la aplicación, por este motivo la gráfica muestra variaciones hasta el final de la iteración. Por otra parte, se dedicó esfuerzo para la solución de tres _bugs_ que habían sido encontrados durante el primer _sprint_.
+
 ![image](https://github.com/user-attachments/assets/fee7bfa4-8181-4b88-a88e-ca398e40370d)
 
 ## Retrospectiva
