@@ -1,0 +1,34 @@
+# Reuniones del equipo
+
+* [Semana 5 - Lunes 04 de noviembre](https://1drv.ms/v/s!AjoHFEIAVlsbjvNRNa0Ibg0MAImDhg?e=R1UEgW)
+* [Semana 6 - Lunes 11 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/EYjsOzxwy6xFqB8siH6curIBWx-kZLIZeyTFrY5f6kY0vw?e=A2R8GJ)
+
+# Sprint planning
+
+Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase inception, sin embargo, se hizo una nueva asignación de responsables. Las historias que se van a asumir en esta iteración son las siguientes:
+
+![image](https://github.com/user-attachments/assets/956353cf-7fca-4489-b1df-e775edffe00a)
+
+Como se puede observar, además de las historias de usuario establecidas, se trabajarán también tres bugs encontrados durante las pruebas realizadas en el sprint anterior. En total se definieron 18 puntos de esfuerzo para este sprint; cabe aclarar que aunque en el sprint anterior se trabajaron 21 puntos de esfuerzo, para esta iteración se tuvo en cuenta el esfuerzo adicional que requerirán la solución de estos bugs.
+
+# Diseño arquitectónico
+
+* [Diseño arquitectónico](https://drive.google.com/file/d/1D4xCweiIYYuuK3SrfGIQ1g0d4UQtLpS3/view?usp=sharing)
+
+# Estrategia de pruebas
+
+* [Estrategia de pruebas](https://drive.google.com/file/d/1DBNoWlQUsDLVSDQ7PjqSh9DaEbki6lje/view?usp=sharing)
+
+# Resultado de las pruebas
+
+## Resultado pruebas manuales
+
+* [Ejecución pruebas sprint 2](https://drive.google.com/file/d/1PvHAi_-qRtr2ZuupTFXBc8cup8EQBpbd/view?usp=sharing)
+
+## Resultado pruebas automatizadas E2E Espresso
+
+![image](https://github.com/user-attachments/assets/cd2935a6-5dea-4b1d-9b5c-9328c384c8a4)
+
+## Errores encontrados
+
+* [BUG04](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/28)
