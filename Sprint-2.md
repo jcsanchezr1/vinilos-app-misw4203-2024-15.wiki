@@ -45,6 +45,8 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 ## Perfilamiento del aplicativo
 * [Informe de perfilamiento](https://drive.google.com/file/d/1Z_Q4i9H1xbYLwadg_gfu3W3_zNuYEYyY/view?usp=sharing)
 
+## Gráfica de velocidad - Burndown chart
+
 ## Retrospectiva
 
 Para la retrospectiva, al igual que en el sprint anterior, utilizamos la técnica DAKI donde cada uno de los integrantes definió los aspectos que consideraba importantes en cada sección de la plantilla. Posteriormente, se llevó a cabo una votación en la que cada integrante seleccionaba los tres puntos que consideraba más relevantes y teniendo en cuenta los resultados se eligió el aspecto con mayor votación de la sección _Add_ y el de mayor votación de la sección _Improve_. Finalmente, para estos dos aspectos seleccionados se definieron las acciones de mejora a considerar para el siguiente sprint, estas acciones de mejora se observan en la parte derecha de la plantilla. Durante la sesión se llevó a cabo una discusión sobre lo reflexionando en el sprint anterior y la forma en que el equipo evolucionó a nivel de producto y de desempeño grupal.
