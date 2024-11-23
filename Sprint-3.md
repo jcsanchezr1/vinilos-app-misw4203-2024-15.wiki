@@ -19,7 +19,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 # Estrategia de pruebas
 
-* [Estrategia de pruebas](pendiente)
+* [Estrategia de pruebas](https://drive.google.com/file/d/1X01CjVWkTa1De4Uap1dyXUR7U0kzBKkO/view?usp=sharing)
 
 # Resultado de las pruebas
 
