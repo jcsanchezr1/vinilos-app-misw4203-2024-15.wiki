@@ -25,4 +25,4 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Resultado pruebas manuales
 
-* [Ejecución pruebas sprint 3](pendiente)
+* [Ejecución pruebas sprint 3](https://drive.google.com/file/d/1sZU7Yuv1us6dryt80HFQ4gLjFfkeWTuZ/view?usp=sharing)
