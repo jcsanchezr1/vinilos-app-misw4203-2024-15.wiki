@@ -26,3 +26,15 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 ## Resultado pruebas manuales
 
 * [Ejecución pruebas sprint 3](https://drive.google.com/file/d/1sZU7Yuv1us6dryt80HFQ4gLjFfkeWTuZ/view?usp=sharing)
+
+# Desempeño de la aplicación
+
+## Informe de micro optimizaciones
+
+* [Informe de micro optimizaciones](pendiente)
+
+## Buenas prácticas para el consumo de memoria y evitar ANRs
+* [Informe de buenas prácticas](pendiente)
+
+## Perfilamiento del aplicativo
+* [Informe de perfilamiento](pendiente)
