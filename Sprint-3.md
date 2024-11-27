@@ -29,6 +29,8 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Resultado pruebas automatizadas E2E Espresso
 
+## Resultado pruebas de reconocimiento
+
 # Desempeño de la aplicación
 
 ## Informe de micro optimizaciones
@@ -40,3 +42,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Perfilamiento del aplicativo
 * [Informe de perfilamiento](pendiente)
+
+# Accesibilidad de la aplicación
+
+* [Resultados test de accesibilidad](pendiente)
