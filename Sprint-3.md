@@ -33,6 +33,10 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 * [Ejecución pruebas de reconocimiento](Resultados-pruebas-de-reconocimiento)
 
+## Errores encontrados
+
+* [BUG05](pendientes)
+
 # Desempeño de la aplicación
 
 ## Informe de micro optimizaciones
