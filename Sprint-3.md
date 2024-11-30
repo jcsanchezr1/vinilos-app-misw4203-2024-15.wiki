@@ -31,6 +31,8 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Resultado pruebas de reconocimiento
 
+* [Ejecución pruebas de reconocimiento](Resultados-pruebas-de-reconocimiento)
+
 # Desempeño de la aplicación
 
 ## Informe de micro optimizaciones
