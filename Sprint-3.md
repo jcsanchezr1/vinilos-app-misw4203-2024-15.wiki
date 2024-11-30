@@ -35,7 +35,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ## Informe de micro optimizaciones
 
-* [Informe de micro optimizaciones](pendiente)
+* [Informe de micro optimizaciones](Informe-de-micro-optimizaciones)
 
 ## Buenas prácticas para el consumo de memoria y evitar ANRs
 * [Informe de buenas prácticas](pendiente)
