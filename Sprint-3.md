@@ -28,6 +28,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 * [Ejecución pruebas sprint 3](https://drive.google.com/file/d/1sZU7Yuv1us6dryt80HFQ4gLjFfkeWTuZ/view?usp=sharing)
 
 ### Resultado pruebas automatizadas E2E Espresso
+![image](https://github.com/user-attachments/assets/2ebc8b14-a73b-4c5a-8b2d-f3d5f8310811)
 
 ### Resultado pruebas de reconocimiento
 
