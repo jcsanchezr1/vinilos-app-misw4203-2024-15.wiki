@@ -48,7 +48,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 * [Informe de buenas prácticas](Evidencia-el-uso-de-buenas-prácticas-para-evitar-ANRs-Sprint-3)
 
 ### Perfilamiento del aplicativo
-* [Informe de perfilamiento](pendiente)
+* [Informe de perfilamiento](https://drive.google.com/file/d/17uMqhyOF7nWg6UjEKupPh99A34cqe_6f/view?usp=sharing)
 
 # Accesibilidad de la aplicación
 
