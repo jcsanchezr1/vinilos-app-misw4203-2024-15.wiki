@@ -35,7 +35,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 
 ### Errores encontrados
 
-* [BUG05](pendientes)
+* [BUG05](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/issues/47)
 
 # Desempeño de la aplicación
 
