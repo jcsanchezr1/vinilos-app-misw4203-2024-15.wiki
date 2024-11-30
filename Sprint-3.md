@@ -45,7 +45,7 @@ Como se puede observar, además de las historias de usuario establecidas, se tra
 * [Informe de micro optimizaciones](Informe-de-micro-optimizaciones)
 
 ### Buenas prácticas para el consumo de memoria y evitar ANRs
-* [Informe de buenas prácticas](pendiente)
+* [Informe de buenas prácticas](Evidencia-el-uso-de-buenas-prácticas-para-evitar-ANRs-Sprint-3)
 
 ### Perfilamiento del aplicativo
 * [Informe de perfilamiento](pendiente)
