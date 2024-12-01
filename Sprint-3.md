@@ -3,7 +3,7 @@
 * [Semana 7 - Lunes 18 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/EchmRdJ4jDVOmtlzwxjVi7ABIiNolrDun8M2VMrVeEuGnw?e=OJBzet)
 * [Semana 7 - Viernes 22 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/ERhzTLdefpNGumvUeZZR_fMBrN5BqIjWKWKUh4D5zjEb5Q?e=7K0HuH)
 * [Semana 8 - Lunes 25 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/EUT8dRHCZVJEtwqJkFHw_nwBtn2Z9C94RP-ZSvmbP56jxg?e=RZea28)
-* [Semana 8 - Viernes 29 de noviembre](pendiente)
+* [Semana 8 - Viernes 29 de noviembre](https://1drv.ms/v/c/1b5b56004214073a/Ec6SJBBEx1lCm_QDkbIwxAoBmUcb2kMitZzwrPEmUPMjQQ?e=bEZcsl)
 
 # Sprint planning
 
