@@ -1,17 +1,9 @@
 # [Home](https://github.com/jcsanchezr1/vinilos-app-misw4203-2024-15/wiki)
 
-# [Semana 1](semana-1)
+# [Inception](Inception)
 
-# [Semana 2](semana-2)
+# [Sprint 1](Sprint-1)
 
-# [Semana 3](semana-3)
+# [Sprint 2](Sprint-2)
 
-# [Semana 4](semana-4)
-
-# [Semana 5](semana-5)
-
-# [Semana 6](semana-6)
-
-# [Semana 7](semana-7)
-
-# [Semana 7](semana-8)
+# [Sprint 3](Sprint-3)
